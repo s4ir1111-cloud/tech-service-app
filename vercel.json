@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/tech-service-app/garden-audit/:path*",
+      "destination": "/garden-audit/:path*"
+    }
+  ]
+}
